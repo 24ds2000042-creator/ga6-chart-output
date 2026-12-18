@@ -1,4 +1,4 @@
 # GA6 Night Chart Report
 
-- Assignment: `tds-2025-09-ga1`
-- Dates: `2`
+- Assignment: `pd-2025-05-30`
+- Dates: `10`
